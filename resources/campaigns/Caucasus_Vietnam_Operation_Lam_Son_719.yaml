@@ -3,19 +3,29 @@ name: Caucasus - Vietnam - Operation Lam Son 719
 theater: Caucasus
 authors: Ghosti
 description: <p>This campaign is set during Operation Lam Son 719 in the Vietnam War. Operation Lam Son 719 was a limited-objective offensive campaign conducted in the southeastern portion of the Kingdom of Laos. The campaign was carried out by the armed forces of South Vietnam from 8 February 1971, during the Vietnam War.</p>
-recommended_player_faction: USA 1970 Limited Armor
-recommended_enemy_faction: Vietnam 1970 Limited Armor
+recommended_player_faction: USA 1970 Limited Armor w/ faux F-111
+recommended_enemy_faction: Viet Cong 1970
 recommended_start_date: 1971-03-01
 miz: Caucasus_Vietnam_Operation_Lam_Son_719.miz
 performance: 3
 version: "10.2"
 
 settings:
+  pretense_supply_mode_dist_to_front: 1
+  pretense_export_mode_dist_to_front: 2
+
   pretense_extra_zone_connections: 0
+  pretense_sead_mission_dist_to_front: 3
+  pretense_strike_mission_dist_to_front: 2
+  pretense_ai_max_mission_dist_to_front: 3
+
+  pretense_disable_ground_assaults: true
   pretense_disable_supply_convoys: true
   pretense_ground_assaults_prefer_roads: false
   pretense_num_of_cargo_planes: 1
   pretense_do_not_generate_sead_missions: true
+  pretense_controllable_carrier: false
+  pretense_carrier_steams_into_wind: false
   perf_culling: true
   perf_culling_distance: 30
   player_skill: "High"
@@ -23,6 +33,7 @@ settings:
   enemy_vehicle_skill: "Average"
   night_day_missions: NightMissions.OnlyDay
   labels: "Dot Only"
+  squadron_random_chance: 100
 
   ground_start_ai_planes: true
   ground_start_scenery_remove_triggers: false
@@ -31,6 +42,7 @@ settings:
 
   plugins:
     gamemaster: true
+    skynetiads: false
     splashdamageclusters: true
     splashdamageclusters.bdaMessages: true
     splashdamageclusters.clusterEffects: true
@@ -44,6 +56,9 @@ settings:
   f105_thunderchief: true
   frenchpack: true
   ov10a_bronco: true
+  oh_6: true
+  oh_6_vietnamassetpack: true
+  vietnamwarvessels: true
 
 squadrons:
   Tuy Hoa Airfield:
@@ -524,6 +539,15 @@ squadrons:
       secondary: air-to-ground
       aircraft:
         - Mi-24P Hind-F
+  Blue CVE:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F4U-1D Corsair
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
   Red LHA-1:
     - primary: CAS
       secondary: air-to-ground
@@ -675,17 +699,17 @@ squadrons:
       secondary: air-to-ground
       aircraft:
         - L-39ZA Albatros
-    - primary: SEAD
+    - primary: DEAD
       secondary: air-to-ground
       aircraft:
-        - Su-22M4 Fitter-K
+        - MiG-21bis Fishbed-N
         
   # Kobuleti
   24:
     - primary: BARCAP
       secondary: air-to-air
       aircraft:
-        - MiG-21bis Fishbed-N
+        - MiG-21MF Fishbed-J
     - primary: DEAD
       secondary: air-to-ground
       aircraft:
@@ -695,17 +719,23 @@ squadrons:
     - primary: BARCAP
       secondary: air-to-air
       aircraft:
-        - MiG-21bis Fishbed-N
+        - MiG-21MF Fishbed-J
     - primary: DEAD
       secondary: air-to-ground
       aircraft:
         - MiG-21bis Fishbed-N
   
-  
+
 carriers:
+  Blue CVE:
+    preferred_name: CVA-19 Hancock
+    preferred_type: USS Bennington (CV-20)
+  Blue LHA:
+    preferred_name: LPH-10 Tripoli
+    preferred_type: LHA-1 Tarawa
   Blue CV59:
-    preferred_name: CV-59 Forrestal
-    preferred_type: Forrestal
+    preferred_name: CVA-61 Ranger
+    preferred_type: CV-59 Forrestal
   Blue CVN65:
     preferred_name: CVN-65 Enterprise
-    preferred_type: Stennis
+    preferred_type: CVN-74 John C. Stennis
