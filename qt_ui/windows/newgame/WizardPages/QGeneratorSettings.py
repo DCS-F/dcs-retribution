@@ -120,6 +120,8 @@ class GeneratorOptions(QtWidgets.QWizardPage):
         self.registerField("f16cm_bl50", self.f16cm_bl50)
         self.f_16_idf = QtWidgets.QCheckBox()
         self.registerField("f_16_idf", self.f_16_idf)
+        self.fa_18d = QtWidgets.QCheckBox()
+        self.registerField("fa_18d", self.fa_18d)
         self.fa_18efg = QtWidgets.QCheckBox()
         self.registerField("fa_18efg", self.fa_18efg)
         self.fa18ef_tanker = QtWidgets.QCheckBox()
@@ -239,6 +241,7 @@ class GeneratorOptions(QtWidgets.QWizardPage):
                 self.f16a_mlu_f16c_bl52d,
             ),
             ("F-16CM Block 50 (version 2.5.6.10)", self.f16cm_bl50),
+            ("F/A-18D Hornet (version 2.7.12.01)", self.fa_18d),
             ("F/A-18E/F/G Super Hornet (version 2.4.4)", self.fa_18efg),
             ("F/A-18E/F Super Hornet AI Tanker (version 2.4.4)", self.fa18ef_tanker),
             ("Frenchpack (v4.9.1)", self.frenchpack),
