@@ -68,7 +68,7 @@ from game.theater.theatergroundobject import (
 )
 from game.theater.theatergroup import TheaterGroup
 from game.unitmap import UnitMap
-from game.utils import Heading
+from game.utils import Heading, knots, mps
 from pydcs_extensions import (
     Char_M551_Sheridan,
     CH_BVS10,
@@ -699,6 +699,15 @@ class PretenseGenericCarrierGenerator(GenericCarrierGenerator):
             else:
                 wind = self.game.conditions.weather.wind.at_0m
                 brc = Heading.from_degrees(wind.direction).opposite
+                carrier_speed = knots(25) - mps(wind.speed)
+                point = ship_group.points[0].position.point_from_heading(
+                    brc.degrees, 100
+                )
+                if self.game.theater.is_in_sea(point):
+                    ship_group.points[0].speed = carrier_speed.meters_per_second
+                    ship_group.add_waypoint(point, carrier_speed.kph)
+                    # Rotate the whole ground object to the new course
+                    self.ground_object.rotate(brc)
 
             # Set Carrier Specific Options
             if g_id == 0 and self.control_point.runway_is_operational():
