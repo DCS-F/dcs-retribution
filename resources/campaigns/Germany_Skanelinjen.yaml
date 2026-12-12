@@ -1,0 +1,736 @@
+---
+name: Germany - Skånelinjen
+theater: Cold War Germany
+authors: Ghosti
+description: <p>The Soviet Union has invaded NATO via Poland. The Soviet Northern Group of Forces alongside Baltic Fleet Units have successfully occupied the northern parts of West Germany up until Kiel, as well as all of Denmark. Baltic Fleet forces have landed maritime infantry and armour in both Malmö and Trelleborg in Sweden. While West German Bundeswehr and NATO allies battle the heavy Soviet tank and motorized rifle armies in the south, Swedish Försvarsmakten must push the Soviet invaders back into the sea and mount a counteroffensive into Denmark.</p>
+recommended_player_faction: USA 1970 Limited Armor w/ faux F-111
+recommended_enemy_faction: Viet Cong 1970
+recommended_start_date: 1972-05-09
+miz: Germany_Skanelinjen.miz
+performance: 3
+version: "10.2"
+
+settings:
+  pretense_supply_mode_dist_to_front: 1
+  pretense_export_mode_dist_to_front: 2
+
+  pretense_extra_zone_connections: 0
+  pretense_sead_mission_dist_to_front: 3
+  pretense_strike_mission_dist_to_front: 2
+  pretense_ai_max_mission_dist_to_front: 3
+
+  pretense_disable_ground_assaults: true
+  pretense_disable_supply_convoys: true
+  pretense_ground_assaults_prefer_roads: false
+  pretense_num_of_cargo_planes: 1
+  pretense_do_not_generate_sead_missions: true
+  pretense_do_not_generate_csar_missions: true
+  pretense_controllable_carrier: false
+  pretense_carrier_steams_into_wind: false
+  perf_culling: true
+  perf_culling_distance: 30
+  player_skill: "High"
+  enemy_skill: "Average"
+  enemy_vehicle_skill: "Average"
+  night_day_missions: NightMissions.OnlyDay
+  labels: "Dot Only"
+  squadron_random_chance: 100
+  default_start_type_client: StartType.WARM
+
+  ground_start_ai_planes: true
+  ground_start_scenery_remove_triggers: false
+  ground_start_ground_power_trucks: false
+  ground_start_ground_power_trucks_roadbase: false
+
+  plugins:
+    gamemaster: true
+    skynetiads: false
+    splashdamageclusters: true
+    splashdamageclusters.bdaMessages: true
+    splashdamageclusters.clusterEffects: true
+    splashdamageclusters.shipRadarDamage: true
+ #Mods to be used
+  a4_skyhawk: true
+  a6a_intruder: true
+  f4bc_phantom: true
+  f100_supersabre: true
+  f104_starfighter: true
+  f105_thunderchief: true
+  frenchpack: true
+  ov10a_bronco: true
+  oh_6: true
+  oh_6_vietnamassetpack: true
+  vietnamwarvessels: true
+
+squadrons:
+
+  # Kolobrzeg-Bagicz airfield
+  # • 871st Pomeranian Red Banner Fighter Aviation Regiment (871st IAP): Stationed at Bagicz from the mid-1960s until the Soviet withdrawal
+  #   in May 1992. The regiment rotated through several generations of Soviet interceptors and tactical fighters during its time at the base:
+  # • MiG-21PFM (Fishbed-F): Operated from 1965 to 1973.
+  # • MiG-23M / MiG-23MLA (Flogger-B/G): Operated from 1973 to 1990. (An unmanned MiG-23M from this regiment famously flew over 900 km across Western Europe after a pilot ejection on July 4, 1989, before crashing in Belgium.)
+  # • MiG-23MLD (Flogger-K): Operated from 1990 until the regiment relocated to Smolensk in 1992
+  Kolobrzeg-Bagicz airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-23MLD Flogger-K
+        - MiG-21bis Fishbed-N
+        - MiG-19P Farmer-B
+    - primary: AEW&C
+      aircraft:
+        - A-50
+      size: 1
+    - primary: Transport
+      secondary: any
+      aircraft:
+        - IL-76MD
+      size: 2
+    - primary: Refueling
+      aircraft:
+        - IL-78M
+      size: 2
+
+  # Sniatowo Airfield (located near Kamien Pomorski, just 22 nautical miles east of the East German border) had no permanently stationed
+  # flying units during the Cold War. Instead, it operated as a joint Polish–Soviet reserve and dispersal airfield (lotnisko zapasowe)
+  # until it was handed over to Polish authorities and closed on April 18, 1991
+Sniatowo Airfield:
+    - primary: SEAD Sweep
+      secondary: air-to-ground
+      aircraft:
+        - Su-17M4 Fitter-K
+      size: 8
+
+  # Makowice Airfield (officially Ploty–Makowice, located about 5 km from Ploty in West Pomerania) had no permanently stationed
+  # combat air units during the Cold War.
+  # Like Sniatowo, it functioned strictly as a Warsaw Pact reserve and dispersal airfield (lotnisko zapasowe)
+  # — featuring a 2,300-meter concrete runway hidden inside dense forests with limited barracks and no hardened
+  # aircraft shelters—designed to absorb dispersed squadrons during exercises or a war against NATO.
+  # Allied Warsaw Pact Dispersal Detachments: During large-scale northern-flank exercises (and in wartime),
+  # Makowice's forested dispersal zones and 2,300-meter strip were also available to Soviet 4th Air Army
+  # tactical fighter and fighter-bomber units operating in Pomerania.
+  # By the late 1980s, the 4th Air Army was one of the few Soviet formations equipped with the Su-27,
+  # specifically tasked with escorting deep-strike Su-24s.
+Makowice Airfield:
+    - primary: BARCAP
+      secondary: air-to-air
+      aircraft:
+        - Su-27 Flanker-B
+
+  # Szczecin-Goleniów Airfield (Glewice)
+  # Constructed in the mid-1950s northeast of the city, Goleniów was the primary military jet base for the Szczecin sector:
+  # • Polish 2nd "Kraków" Fighter Aviation Regiment (2. Pulk Lotnictwa Mysliwskiego):
+  # Stationed here from 1956–1957 until the end of the Cold War. It operated Lim-2/Lim-5 (MiG-15/17) fighters
+  # before transitioning to MiG-21 interceptors, tasked with defending the Szczecin port, the Oder estuary,
+  # and the northwestern airspace alongside Soviet regiments at Kluczewo and Chojna.
+Szczecin-Golenio Airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-23MLD Flogger-K
+        - MiG-21bis Fishbed-N
+        - MiG-19P Farmer-B
+
+  # Kluczewo
+  # 159th "Novorossiysk" Guards Fighter Aviation Regiment (159th GvIAP): Stationed at Kluczewo from 1964 until July 1992.
+  # It transitioned through several generations of front-line fighters, notably operating MiG-21 variants before re-equipping
+  # with 39 Su-27 Flankers (33 single-seat Su-27s and 6 two-seat Su-27UBs) in 1988—making it one of the premier Soviet
+  # air superiority regiments in Central Europe.
+Kluczewo:
+    - primary: BARCAP
+      secondary: air-to-air
+      aircraft:
+        - Su-27 Flanker-B
+        - MiG-21bis Fishbed-N
+
+  # Garz Airfield (located on the island of Usedom in East Germany, right next to the Polish border and Swinoujscie,
+  # now known as Heringsdorf Airport) was operated during the Cold War by the East German Air Force (Luftstreitkräfte der NVA).
+  # East German NVA Units (1960s–1990)
+  # After being transferred to East German control and expanded with a 2,300-meter concrete runway, Garz served primarily as a
+  # combat training, air-to-air gunnery, and dispersal airfield (Ausweichflugplatz) for the East German Air Force:
+  # • Zieldarstellungskette 33 (ZDK-33 / Target Towing Flight 33): Permanently stationed at Garz (alongside Peenemünde),
+  # this specialized NVA unit operated L-39ZO Albatros jets (and earlier MiG-17s and Il-28s) to tow aerial targets over
+  # the Baltic Sea firing ranges for Warsaw Pact fighter regiments.
+  # • Jagdfliegergeschwader 9 (JG-9 / Fighter Wing 9): Based just up the island at Peenemünde
+  # (operating MiG-21s and later MiG-23MLs), JG-9 regularly deployed squadrons to Garz for gunnery exercises and used Garz
+  # as its primary alternate dispersal strip.
+  
+  # Peenemünde Airfield (located on the northern tip of Usedom Island in East Germany) was the premier coastal fighter base
+  # of the East German Air Force (Luftstreitkräfte der NVA), hosting Jagdfliegergeschwader 9 (JG-9) from 1961 until
+  # German reunification in 1990.
+  # East German NVA Flying Units (1961–1990)
+  # Once handed over to the National People's Army (NVA), Peenemünde became one of the Warsaw Pact's elite frontline air defense bases:
+  # • Jagdfliegergeschwader 9 "Heinrich Rau" (JG-9 / Fighter Wing 9): The sole East German fighter wing equipped with the MiG-23.
+  # JG-9 was responsible for policing the Baltic airspace from the Polish border west past Rügen and escorting Soviet maritime
+  # strike/reconnaissance aircraft over the western Baltic. Its aircraft evolution included:
+  # • MiG-17F / MiG-19S (early 1960s)
+  # • MiG-21F-13 / PF / PFM / M / MF (1962–1970s)
+  # • MiG-23MF & MiG-23ML (Flogger-B/G) (operated from the mid-1970s until 1990, making JG-9 the top-tier East German interceptor wing)
+  
+
+  Ubon RTAFB North:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-23MLD Flogger-K
+        - MiG-21bis Fishbed-N
+  Nakhon Phanom RTAFB East:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - P-47D-40 Thunderbolt
+  Nakhon Phanom RTAFB West:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - P-51D-30-NA Mustang
+  Udorn RTAFB West:
+    - primary: SEAD
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+  Udorn RTAFB East:
+    - primary: SEAD
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+  Korat RTAFB West:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - F-4E Phantom II
+    - primary: SEAD
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+  Korat RTAFB East:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - F-4E Phantom II
+    - primary: SEAD
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+  Korat RTAFB Southeast:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - F-4E Phantom II
+    - primary: SEAD
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+  Takhli RTAFB South:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F-100 Super Sabre
+  Takhli RTAFB North:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F-104C Starfighter
+    - primary: SEAD
+      secondary: air-to-ground
+      aircraft:
+        - Su-24M Fencer-D
+  Don Muang RTAFB:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F-100 Super Sabre
+  Don Muang RTAFB Heliport:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+  U-Tapao RTAFB Heliport:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+  U-Tapao RTAFB - 4258th - East:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+  U-Tapao RTAFB - 4258th - West:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+  U-Tapao RTAFB - 307th - East:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+  U-Tapao RTAFB - 307th - West:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+  U-Tapao Royal Thai Navy Base - East:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+  U-Tapao Royal Thai Navy Base - West:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+  U-Tapao Royal Thai Navy Base - Heliport:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Ka-50 Hokum
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Mi-24P Hind-F
+  Nam Phong RTAFB Heliport:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Ka-50 Hokum
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Mi-24P Hind-F
+  Nam Phong RTAFB West:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+  Nam Phong RTAFB East:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+  Project Field Goal North Airstrip:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - P-47D-40 Thunderbolt
+  Project Field Goal South Airstrip:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - P-51D-30-NA Mustang
+  Operation Millpond North Airstrip:
+    - primary: CAS
+      aircraft:
+        - A-20G Havoc
+  Operation Millpond South Airstrip:
+    - primary: CAS
+      aircraft:
+        - A-20G Havoc
+  609th Special Operations North Airstrip:
+    - primary: CAS
+      aircraft:
+        - A-20G Havoc
+  609th Special Operations East Airstrip:
+    - primary: CAS
+      aircraft:
+        - A-20G Havoc
+  609th Special Operations West Airstrip:
+    - primary: CAS
+      aircraft:
+        - A-20G Havoc
+  609th Special Operations South Airstrip:
+    - primary: CAS
+      aircraft:
+        - A-20G Havoc
+  Khe Sanh Combat Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Ca Lu Combat Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Camp Carroll Firebase:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Lang Vei:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Cam Lo river valley:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Quang Tri Combat Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Dong Hoi Forward Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  # Ho Chi Minh Trail - Vientiane:
+  # Ho Chi Minh Trail - Ban Longtiang:
+  # Ho Chi Minh Trail - Savannakhet:
+  # Ho Chi Minh Trail - Muong Phine:
+  # Ho Chi Minh Trail - Tchepone:
+  # Ho Chi Minh Trail - Saravane:
+  # Ho Chi Minh Trail - Attopeu:
+  # Ho Chi Minh Trail - Pakse North:
+  # Ho Chi Minh Trail - Pakse South:
+  # Ho Chi Minh Trail - Paksong:
+  # Paksong Airfield South:
+  # Paksong Airfield North:
+  Tchepone Airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-15bis Fagot
+  Nape Pass Airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-19P Farmer-B
+  Nape Pass FARP:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Rao Co Mountain West Outpost:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Rao Co Mountain East Outpost:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Nam Phao FARP:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Vinh Airbase:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Su-24M Fencer-D
+  Thanh Hoa Bridge:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Hoa Lac Airbase:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-19P Farmer-B
+  Dien Bien Phu Airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-15bis Fagot
+  Lao Cai Helicopter Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Na San Helicopter Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Ban Puoi Helicopter Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Nghia Lo Helicopter Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip  
+  Than Uyen Helicopter Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Yen Bai Helicopter Base:
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Hanoi Gia Lam Airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-15bis Fagot
+  Hanoi Bac Mai Airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-19P Farmer-B
+  Haiphong Cat Bi Airfield:
+    - primary: SEAD
+      secondary: air-to-ground
+      aircraft:
+        - Su-22M4 Fitter-K
+
+  Blue CV59:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - F-4B Phantom II
+    - primary: Refueling
+      aircraft:
+        - S-3B Tanker
+    - primary: Strike
+      secondary: any
+      aircraft:
+        - S-3B Viking
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - A-6A Intruder
+    - primary: CAS
+      secondary: any
+      aircraft:
+        - A-4E Skyhawk
+    - primary: AEW&C
+      aircraft:
+        - E-2C Hawkeye
+  Blue CVN65:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - F-4B Phantom II
+    - primary: Refueling
+      aircraft:
+        - S-3B Tanker
+    - primary: Strike
+      secondary: any
+      aircraft:
+        - S-3B Viking
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - A-6A Intruder
+    - primary: CAS
+      secondary: any
+      aircraft:
+        - A-4E Skyhawk
+    - primary: AEW&C
+      aircraft:
+        - E-2C Hawkeye
+  Blue LHA:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - AH-1G Cobra
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Ka-50 Hokum
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Mi-24P Hind-F
+  Blue CVE:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F4U-1D Corsair
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - UH-1H Iroquois
+  Red LHA-1:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+  Red LHA-2:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+    - primary: BAI
+      secondary: air-to-ground
+      aircraft:
+        - Mi-8MTV2 Hip
+        
+  # Maykop-Khanskaya
+  16:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-15bis Fagot
+  
+  # Mineralnye Vody
+  26:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - F-5E Tiger II
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - F-104C Starfighter
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F-104C Starfighter
+    - primary: SEAD
+      secondary: air-to-ground
+      aircraft:
+        - Su-24M Fencer-D
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - P-47D-40 Thunderbolt
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - P-51D-30-NA Mustang
+  # Nalchik
+  27:
+    - primary: BAI
+      secondary: any
+      aircraft:
+        - F-4E Phantom II
+    - primary: BAI
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+  # Mozdok
+  28:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+    - primary: BAI
+      secondary: any
+      aircraft:
+        - F-4E Phantom II
+    - primary: BAI
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F-104C Starfighter
+    - primary: SEAD
+      secondary: air-to-ground
+      aircraft:
+        - Su-24M Fencer-D
+    - primary: Transport
+      aircraft:
+        - C-130
+    - primary: Transport
+      aircraft:
+        - CH-47D
+    - primary: AEW&C
+      aircraft:
+        - E-3A
+    - primary: Refueling
+      aircraft:
+        - KC-135 Stratotanker
+    - primary: Refueling
+      aircraft:
+        - KC-135 Stratotanker MPRS
+  # Beslan
+  32:
+    - primary: CAS
+      aircraft:
+        - A-20G Havoc
+        
+  # Sukhumi-Babushara
+  20:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-19P Farmer-B
+
+  # Gudauta
+  21:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - L-39ZA Albatros
+
+  # Senaki-Kholki
+  23:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-15bis Fagot
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - L-39ZA Albatros
+    - primary: DEAD
+      secondary: air-to-ground
+      aircraft:
+        - MiG-21bis Fishbed-N
+        
+  # Kobuleti
+  24:
+    - primary: BARCAP
+      secondary: air-to-air
+      aircraft:
+        - MiG-21MF Fishbed-J
+    - primary: DEAD
+      secondary: air-to-ground
+      aircraft:
+        - MiG-21bis Fishbed-N
+  # Kutaisi
+  25:
+    - primary: BARCAP
+      secondary: air-to-air
+      aircraft:
+        - MiG-21MF Fishbed-J
+    - primary: DEAD
+      secondary: air-to-ground
+      aircraft:
+        - MiG-21bis Fishbed-N
+  
+
+carriers:
+  Blue CVE:
+    preferred_name: CVA-19 Hancock
+    preferred_type: USS Bennington (CV-20)
+  Blue LHA:
+    preferred_name: LPH-10 Tripoli
+    preferred_type: LHA-1 Tarawa
+  Blue CV59:
+    preferred_name: CVA-61 Ranger
+    preferred_type: CV-59 Forrestal
+  Blue CVN65:
+    preferred_name: CVN-65 Enterprise
+    preferred_type: CVN-74 John C. Stennis
