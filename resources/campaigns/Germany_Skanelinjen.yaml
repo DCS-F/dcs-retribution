@@ -65,10 +65,12 @@ settings:
 squadrons:
 
   # Kolobrzeg-Bagicz airfield
-  # • 871st Pomeranian Red Banner Fighter Aviation Regiment (871st IAP): Stationed at Bagicz from the mid-1960s until the Soviet withdrawal
-  #   in May 1992. The regiment rotated through several generations of Soviet interceptors and tactical fighters during its time at the base:
+  # • 871st Pomeranian Red Banner Fighter Aviation Regiment (871st IAP): Stationed at Bagicz from the mid-1960s until
+  # the Soviet withdrawal in May 1992. The regiment rotated through several generations of Soviet interceptors and
+  # tactical fighters during its time at the base:
   # • MiG-21PFM (Fishbed-F): Operated from 1965 to 1973.
-  # • MiG-23M / MiG-23MLA (Flogger-B/G): Operated from 1973 to 1990. (An unmanned MiG-23M from this regiment famously flew over 900 km across Western Europe after a pilot ejection on July 4, 1989, before crashing in Belgium.)
+  # • MiG-23M / MiG-23MLA (Flogger-B/G): Operated from 1973 to 1990. (An unmanned MiG-23M from this regiment famously
+  #   flew over 900 km across Western Europe after a pilot ejection on July 4, 1989, before crashing in Belgium.)
   # • MiG-23MLD (Flogger-K): Operated from 1990 until the regiment relocated to Smolensk in 1992
   Kolobrzeg-Bagicz airfield:
     - primary: BARCAP
@@ -91,18 +93,18 @@ squadrons:
         - IL-78M
       size: 2
 
-  # Sniatowo Airfield (located near Kamien Pomorski, just 22 nautical miles east of the East German border) had no permanently stationed
-  # flying units during the Cold War. Instead, it operated as a joint Polish–Soviet reserve and dispersal airfield (lotnisko zapasowe)
-  # until it was handed over to Polish authorities and closed on April 18, 1991
-Sniatowo Airfield:
+  # Sniatowo Airfield (located near Kamien Pomorski, just 22 nautical miles east of the East German border) had no
+  # permanently stationed flying units during the Cold War. Instead, it operated as a joint Polish–Soviet reserve and
+  # dispersal airfield (lotnisko zapasowe) until it was handed over to Polish authorities and closed on April 18, 1991.
+  Sniatowo Airfield:
     - primary: SEAD Sweep
       secondary: air-to-ground
       aircraft:
         - Su-17M4 Fitter-K
       size: 8
 
-  # Makowice Airfield (officially Ploty–Makowice, located about 5 km from Ploty in West Pomerania) had no permanently stationed
-  # combat air units during the Cold War.
+  # Makowice Airfield (officially Ploty–Makowice, located about 5 km from Ploty in West Pomerania) had no permanently
+  # stationed combat air units during the Cold War.
   # Like Sniatowo, it functioned strictly as a Warsaw Pact reserve and dispersal airfield (lotnisko zapasowe)
   # — featuring a 2,300-meter concrete runway hidden inside dense forests with limited barracks and no hardened
   # aircraft shelters—designed to absorb dispersed squadrons during exercises or a war against NATO.
@@ -111,19 +113,19 @@ Sniatowo Airfield:
   # tactical fighter and fighter-bomber units operating in Pomerania.
   # By the late 1980s, the 4th Air Army was one of the few Soviet formations equipped with the Su-27,
   # specifically tasked with escorting deep-strike Su-24s.
-Makowice Airfield:
+  Makowice Airfield:
     - primary: BARCAP
       secondary: air-to-air
       aircraft:
         - Su-27 Flanker-B
 
-  # Szczecin-Goleniów Airfield (Glewice)
-  # Constructed in the mid-1950s northeast of the city, Goleniów was the primary military jet base for the Szczecin sector:
+  # Szczecin-Goleniów Airfield (Glewice); Constructed in the mid-1950s
+  # northeast of the city, Goleniów was the primary military jet base for the Szczecin sector:
   # • Polish 2nd "Kraków" Fighter Aviation Regiment (2. Pulk Lotnictwa Mysliwskiego):
-  # Stationed here from 1956–1957 until the end of the Cold War. It operated Lim-2/Lim-5 (MiG-15/17) fighters
+  # Stationed here from 1956 to 1957 until the end of the Cold War. It operated Lim-2/Lim-5 (MiG-15/17) fighters
   # before transitioning to MiG-21 interceptors, tasked with defending the Szczecin port, the Oder estuary,
   # and the northwestern airspace alongside Soviet regiments at Kluczewo and Chojna.
-Szczecin-Golenio Airfield:
+  Szczecin-Golenio Airfield:
     - primary: BARCAP
       secondary: any
       aircraft:
@@ -131,30 +133,46 @@ Szczecin-Golenio Airfield:
         - MiG-21bis Fishbed-N
         - MiG-19P Farmer-B
 
-  # Kluczewo
-  # 159th "Novorossiysk" Guards Fighter Aviation Regiment (159th GvIAP): Stationed at Kluczewo from 1964 until July 1992.
-  # It transitioned through several generations of front-line fighters, notably operating MiG-21 variants before re-equipping
+  # Kluczewo; 59th "Novorossiysk" Guards Fighter Aviation Regiment (159th GvIAP):
+  # 1 Stationed at Kluczewo from 1964 until July 1992. It transitioned through several generations
+  # of front-line fighters, notably operating MiG-21 variants before re-equipping
   # with 39 Su-27 Flankers (33 single-seat Su-27s and 6 two-seat Su-27UBs) in 1988—making it one of the premier Soviet
   # air superiority regiments in Central Europe.
-Kluczewo:
+  Kluczewo:
     - primary: BARCAP
       secondary: air-to-air
       aircraft:
         - Su-27 Flanker-B
         - MiG-21bis Fishbed-N
 
+# Ferdinandshof (located in the former Bezirk Neubrandenburg, modern-day Mecklenburg-Vorpommern) was a designated
+# NVA prepared helicopter landing site (Hubschrauberlandeplatz). It was maintained so that NVA or Soviet (GSFG)
+# helicopters—such as Mi-2, Mi-8, or Mi-24 units—could be dispersed to the site and achieve operational readiness
+# within a few hours during exercises or wartime mobilization
+  H GDR 05:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
   # Garz Airfield (located on the island of Usedom in East Germany, right next to the Polish border and Swinoujscie,
-  # now known as Heringsdorf Airport) was operated during the Cold War by the East German Air Force (Luftstreitkräfte der NVA).
-  # East German NVA Units (1960s–1990)
-  # After being transferred to East German control and expanded with a 2,300-meter concrete runway, Garz served primarily as a
-  # combat training, air-to-air gunnery, and dispersal airfield (Ausweichflugplatz) for the East German Air Force:
+  # now known as Heringsdorf Airport) was operated during the Cold War by the East German Air Force
+  # (Luftstreitkräfte der NVA). East German NVA Units (1960s–1990)
+  # After being transferred to East German control and expanded with a 2,300-meter concrete runway, Garz served
+  # primarily as a combat training, air-to-air gunnery, and dispersal airfield (Ausweichflugplatz) for the
+  # East German Air Force:
   # • Zieldarstellungskette 33 (ZDK-33 / Target Towing Flight 33): Permanently stationed at Garz (alongside Peenemünde),
-  # this specialized NVA unit operated L-39ZO Albatros jets (and earlier MiG-17s and Il-28s) to tow aerial targets over
-  # the Baltic Sea firing ranges for Warsaw Pact fighter regiments.
+  #   this specialized NVA unit operated L-39ZO Albatros jets (and earlier MiG-17s and Il-28s) to tow aerial targets
+  #   over the Baltic Sea firing ranges for Warsaw Pact fighter regiments.
   # • Jagdfliegergeschwader 9 (JG-9 / Fighter Wing 9): Based just up the island at Peenemünde
-  # (operating MiG-21s and later MiG-23MLs), JG-9 regularly deployed squadrons to Garz for gunnery exercises and used Garz
-  # as its primary alternate dispersal strip.
-  
+  #   (operating MiG-21s and later MiG-23MLs), JG-9 regularly deployed squadrons to Garz for gunnery exercises and used
+  #   Garz as its primary alternate dispersal strip.
+  Garz Airfield:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - L-39ZA Albatros
+
   # Peenemünde Airfield (located on the northern tip of Usedom Island in East Germany) was the premier coastal fighter base
   # of the East German Air Force (Luftstreitkräfte der NVA), hosting Jagdfliegergeschwader 9 (JG-9) from 1961 until
   # German reunification in 1990.
@@ -166,7 +184,32 @@ Kluczewo:
   # • MiG-17F / MiG-19S (early 1960s)
   # • MiG-21F-13 / PF / PFM / M / MF (1962–1970s)
   # • MiG-23MF & MiG-23ML (Flogger-B/G) (operated from the mid-1970s until 1990, making JG-9 the top-tier East German interceptor wing)
-  
+  Peenemünde Airfield:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-23MLD Flogger-K
+        - MiG-21bis Fishbed-N
+        - MiG-19P Farmer-B
+
+  # Tutow Airfield (located near Demmin in modern-day Mecklenburg-Vorpommern) was a major, permanent Cold War military
+  # airbase operated primarily by Soviet forces (GSFG / 16th Air Army) and partially shared with the East German NVA
+  # until 1985.
+  # Cold War Garrison & Units:
+  # • Soviet Air Force (16th Air Army): After WWII, the Soviets rebuilt the site in the early 1950s with a
+  #   concrete runway. It housed a Soviet fighter-bomber regiment (notably the 730th Fighter-Bomber Aviation
+  #   Regiment / 730th APIB, flying MiG-17s, MiG-21s, and later Su-17s) before the unit moved to Neuruppin in the 1980s,
+  #   after which Tutow was used as an alternate/dispersal airfield and training range hub.
+Tutow Airfield:
+    - primary: BARCAP
+      secondary: air-to-air
+      aircraft:
+        - MiG-21bis Fishbed-N
+        - MiG-19P Farmer-B
+    - primary: SEAD Sweep
+      secondary: air-to-ground
+      aircraft:
+        - Su-17M4 Fitter-K
 
   Ubon RTAFB North:
     - primary: BARCAP
