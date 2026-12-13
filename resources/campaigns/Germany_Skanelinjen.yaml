@@ -192,6 +192,23 @@ squadrons:
         - MiG-21bis Fishbed-N
         - MiG-19P Farmer-B
 
+  # During the GDR era, Greifswald's primary aviation presence was an NVA/Volksmarine naval medical school with a
+  # helicopter landing pad and a late-GDR air rescue (SMH) helicopter station established in April 1990.
+  # Aviation & Military Presence in Greifswald:
+  # • NVA Military Medical Section (Militärmedizinische Sektion): Greifswald was a major center for East German military
+  #   medicine (attached to the University of Greifswald), training medical officers for the NVA and Volksmarine.
+  #   The clinical complex maintained a landing pad (Hubschrauberlandeplatz) for medical evacuations (Krankentransport)
+  #   flown by NVA Mi-2 or Mi-8 helicopters, rather than permanently stationed combat units.
+  # • GDR Air Rescue Center (April 1990): On April 10, 1990—during the final months of the GDR—Greifswald became one of
+  #   eight official air rescue centers (Luftrettungszentren) established in East Germany. Operating from the University
+  #   Hospital, it initially flew a Soviet-built Mil Mi-2 marked for Schnelle Medizinische Hilfe (SMH) before
+  #   transitioning to Bundeswehr SAR and later DRF Luftrettung (Christoph 47).
+  H GDR 03:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
   # Tutow Airfield (located near Demmin in modern-day Mecklenburg-Vorpommern) was a major, permanent Cold War military
   # airbase operated primarily by Soviet forces (GSFG / 16th Air Army) and partially shared with the East German NVA
   # until 1985.
@@ -200,7 +217,7 @@ squadrons:
   #   concrete runway. It housed a Soviet fighter-bomber regiment (notably the 730th Fighter-Bomber Aviation
   #   Regiment / 730th APIB, flying MiG-17s, MiG-21s, and later Su-17s) before the unit moved to Neuruppin in the 1980s,
   #   after which Tutow was used as an alternate/dispersal airfield and training range hub.
-Tutow Airfield:
+  Tutow Airfield:
     - primary: BARCAP
       secondary: air-to-air
       aircraft:
@@ -210,6 +227,48 @@ Tutow Airfield:
       secondary: air-to-ground
       aircraft:
         - Su-17M4 Fitter-K
+
+  # Utzedel (located south of Demmin in Mecklenburg-Vorpommern) was a major East German NVA fuel and logistics depot
+  # (Betriebsstofflager) equipped with a military helipad (Hubschrauberlandeplatz). Because Utzedel was a logistics
+  # facility, its landing pad was used by visiting liaison, transport, and inspection helicopters
+  # (such as Mi-2 and Mi-8 helicopters) from nearby NVA units — most notably Hubschrauberstaffel 16 (HS-16)
+  # of the Border Troops or Kampfhubschraubergeschwader 5 (KHG-5) based about 45 km south at Basepohl.
+  H GDR 09:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # Stralsund-Parow
+  # Home to the Volksmarine's Marinehubschraubergeschwader 18 (MHG-18), operating Mi-4, Mi-8, and Mi-14 naval
+  # helicopters for anti-submarine warfare, minesweeping, and coastal SAR.
+  H GDR 02:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # Laage Airfield (south of Rostock) was the newest and most modern combat airbase built by East Germany during the
+  # Cold War, opening in 1984 to house two specialized Sukhoi Su-22M4 (Fitter-K) strike wings:
+  # Jagdbombenfliegergeschwader 77 (JBG-77) and Marinefliegergeschwader 28 (MFG-28).
+  Laage Airfield:
+    - primary: SEAD Sweep
+      secondary: air-to-ground
+      aircraft:
+        - Su-17M4 Fitter-K
+
+  # Naval Station Marienleuchte is a coastal reconnaissance and signals intelligence facility located on the
+  # northeastern tip of the island of Fehmarn in the Baltic Sea.
+  # Naval Station Marienleuchte's intelligence work was closely integrated with the
+  # German Naval Air Arm (Marineflieger).
+  # West German naval helicopters—such as the Sikorsky H-34G or Westland Sea King Mk 41 from Marinefliegergeschwader 5
+  # (based in Kiel-Holtenau) — visited Marienleuchte for transport, VIP visits, or Search and Rescue (SAR)
+  # missions in the Baltic
+  Navy station Marienleuchte:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-24V Hind-E
 
   Ubon RTAFB North:
     - primary: BARCAP
