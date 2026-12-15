@@ -239,6 +239,15 @@ squadrons:
       aircraft:
         - Mi-8MTV2 Hip
 
+  # Laage Airfield (south of Rostock) was the newest and most modern combat airbase built by East Germany during the
+  # Cold War, opening in 1984 to house two specialized Sukhoi Su-22M4 (Fitter-K) strike wings:
+  # Jagdbombenfliegergeschwader 77 (JBG-77) and Marinefliegergeschwader 28 (MFG-28).
+  Laage Airfield:
+    - primary: SEAD Sweep
+      secondary: air-to-ground
+      aircraft:
+        - Su-17M4 Fitter-K
+
   # Stralsund-Parow
   # Home to the Volksmarine's Marinehubschraubergeschwader 18 (MHG-18), operating Mi-4, Mi-8, and Mi-14 naval
   # helicopters for anti-submarine warfare, minesweeping, and coastal SAR.
@@ -248,14 +257,94 @@ squadrons:
       aircraft:
         - Mi-8MTV2 Hip
 
-  # Laage Airfield (south of Rostock) was the newest and most modern combat airbase built by East Germany during the
-  # Cold War, opening in 1984 to house two specialized Sukhoi Su-22M4 (Fitter-K) strike wings:
-  # Jagdbombenfliegergeschwader 77 (JBG-77) and Marinefliegergeschwader 28 (MFG-28).
-  Laage Airfield:
-    - primary: SEAD Sweep
+  # During the GDR era, Putbus (on the island of Rügen) rotary-wing activity included prepared landing zones
+  # (Hubschrauberlandeplätze) and agricultural/emergency flights. Temporary landing sites in the area were used
+  # for exercises, VIP transport, or emergency medical evacuations (such as during the severe winter blizzards
+  # of 1978/79 when Rügen was cut off from the mainland).
+  H GDR 32:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # During the GDR era, Sassnitz (on the eastern coast of Rügen) was a major Volksmarine naval port and shore-support garrison,
+  # Helicopter Operations: helicopter flights into Sassnitz — typically Mi-8 or Mi-14 aircraft from MHG-18
+  # in Parow—were transient missions operating from designated landing pads (Hubschrauberlandeplätze) near
+  # the naval port or Dwasieden barracks for ship-to-shore transfers, VIP visits, or maritime rescue.
+  H GDR 30:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # During the GDR era, Prohn (located roughly 4 kilometers west of Parow) sat directly adjacent to the Parow naval
+  # helicopter base and served as its immediate training airspace, maritime test zone, and approach corridor.
+  # Connection to Volksmarine Helicopter Operations
+  # • Proximity to Parow (MHG-18): Prohn borders the southern edge of the Parow military compound. Helicopters from
+  #   Marinehubschraubergeschwader 18 (MHG-18) routinely flew low-altitude training patterns directly over Prohn
+  #   and its surrounding fields.
+  # • Water-Landing & Weapons Training (Prohner Wiek): The shallow coastal bay immediately north of the village
+  #   (Prohner Wiek) was used by the Volksmarine for amphibious helicopter training. On September 22, 1984, MHG-18
+  #   conducted the NVA's first amphibious water landing with a Mil Mi-14PL in the Prohner Wiek.
+  H GDR 31:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # During the GDR era, Groß Mohrdorf (located roughly 12 km northwest of Stralsund/Parow) was an NVA reserve and
+  # dispersal airfield (Dezentralisierungsflugplatz) for fixed-wing fighter and naval attack jets.
+  # Role and Operations at Groß Mohrdorf
+  # • Reserve Fighter Base (1974–1980s): Constructed between 1967 and 1974 (NVA Object 01/914, airfield codes 2092
+  #   and later 2132), the site initially featured a 2,300-meter grass runway with concrete touchdown pads.
+  #   It served as a dispersed field (Feldflugplatz) for Jagdfliegergeschwader 9 (JG-9) out of Peenemünde
+  #   (flying MiG-21s and MiG-23s).
+  Gross Mohrdorf:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-23MLD Flogger-K
+        - MiG-21bis Fishbed-N
+        - MiG-19P Farmer-B
+
+  # During the Cold War, Barth Airfield served as an alternate/diversion airfield (Ausweichflugplatz) for the
+  # East German Volksmarine's Naval Helicopter Wing 18 (Marinehubschraubergeschwader 18 / MHG-18),
+  # as well as a parachute training hub for NVA special and airborne forces.
+  Barth Airfield:
+    - primary: CAS
       secondary: air-to-ground
       aircraft:
-        - Su-17M4 Fitter-K
+        - L-39ZA Albatros
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # Wilmsdorf sat directly inside the GDR's tightly restricted coastal border zone (Sperrgebiet) surrounded by
+  # East German Border Troops (Grenztruppen) installations.
+  # Border Troops (Grenzregiment 6 "Hans Kollwitz"): The entire strip from Dassow north through Wilmstorf to the
+  # coast (Harkensee/Barendorf) was patrolled by companies of Grenzregiment 6. Key local compounds included:
+  # Dassow & Pötenitz: Hosted border company quarters, a training company (Ausbildungskompanie Dassow), and a
+  # dense line of watchtowers and command posts (Führungsstellen) along the Dassower See.
+  # Coastal Radar & Air Defense (~4–6 km northeast): Just up the coast near Kalkhorst and Elmenhorst, the NVA
+  # operated a coastal radar post (Funktechnische Kompanie 233) and a surface-to-air missile battery
+  # (Fla-Raketenabteilung 4331) guarding the Lübeck Bay airspace.
+  H GDR 21:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # Soviet Airbase Damgarten (Pütnitz): Located on the Pütnitz peninsula immediately north of Damgarten, this
+  # 600-hectare complex was operated by the Soviet 16th Air Army (housing the 773rd Fighter Aviation Regiment
+  # flying MiG-21/MiG-23/MiG-29s and the 74th Independent Target-Towing Squadron with Il-28s).
+  Damgarten:
+    - primary: BARCAP
+      secondary: any
+      aircraft:
+        - MiG-29A Fulcrum-A
+        - MiG-23MLD Flogger-K
+        - MiG-21bis Fishbed-N
 
   # Naval Station Marienleuchte is a coastal reconnaissance and signals intelligence facility located on the
   # northeastern tip of the island of Fehmarn in the Baltic Sea.
