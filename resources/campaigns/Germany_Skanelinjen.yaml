@@ -346,6 +346,38 @@ squadrons:
         - MiG-23MLD Flogger-K
         - MiG-21bis Fishbed-N
 
+  # Rostock-Gehlsdorf (Kommando der Volksmarine): The headquarters of the East German Navy.
+  H GDR 01:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # Wismar: Located roughly 2 km northeast of the city center, this airstrip operated during the GDR era for GST
+  # (Society for Sport and Technology) gliding/paramilitary flight training and Interflug agricultural
+  # crop-dusting flights (using Z-37 and An-2 aircraft), while serving as a basic emergency/auxiliary landing field.
+  Wismar Airfield:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - L-39ZA Albatros
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # Wismar was a major Soviet Army garrison during the Cold War:
+  # • Soviet 94th Guards Motor Rifle Division (2nd Guards Tank Army): Stationed in Wismar's barracks complexes,
+  #   housing the 288th Guards Motor Rifle Regiment and the 199th Guards Self-Propelled Artillery Regiment.
+  # • Helicopter Operations: Visiting liaison or divisional helicopters (such as Mi-2 or Mi-8 aircraft attached
+  #   to the 94th Guards Motor Rifle Division from Schwerin) used landing pads at the Soviet barracks or
+  #   training grounds at the Wismar military base.
+  H GDR 17:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
   # Naval Station Marienleuchte is a coastal reconnaissance and signals intelligence facility located on the
   # northeastern tip of the island of Fehmarn in the Baltic Sea.
   # Naval Station Marienleuchte's intelligence work was closely integrated with the
