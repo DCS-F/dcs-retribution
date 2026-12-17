@@ -153,7 +153,7 @@ squadrons:
     - primary: Air Assault
       secondary: any
       aircraft:
-        - Mi-8MTV2 Hip
+        - Mi-24V Hind-E
 
   # Garz Airfield (located on the island of Usedom in East Germany, right next to the Polish border and Swinoujscie,
   # now known as Heringsdorf Airport) was operated during the Cold War by the East German Air Force
@@ -377,6 +377,42 @@ squadrons:
       secondary: any
       aircraft:
         - Mi-8MTV2 Hip
+
+  # Lübeck - Mid-to-Late Cold War Operations (1950s–1990)
+  # • Contract Target-Towing Detachments: Throughout the Cold War, Lübeck served as a base for civilian contract
+  #   target-towing aircraft (such as Vickers Varsity, Hawker Sea Fury, Douglas A-26 Invader, and later Learjet
+  #   / OV-10B Bronco detachments) supporting West German Navy (Bundesmarine) anti-aircraft gunnery training in
+  #   the Bay of Lübeck (Todendorf/Putlos ranges).
+  # • Air Rescue & Border Patrol Helicopters: Starting in 1976, Lübeck-Blankensee became the home station of the
+  #   rescue helicopter Christoph 12 (operated by the Bundesgrenzschutz / Federal Border Guard flying Bell UH-1D
+  #   and Bölkow Bo 105 helicopters) for emergency medical and border-zone missions. Visiting Bundeswehr
+  #   (Army Aviation) and Bundesgrenzschutz helicopters also routinely staged through Lübeck during border
+  #   patrols and NATO exercises.
+
+  # Lübeck hospital
+  H Med FRG 01:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-8MTV2 Hip
+
+  # Standortübungsplatz Wüstenei (Northwest Lübeck): Opened in 1965 on a 386-hectare site near the Lübeck motorway
+  # junction, this garrison training ground was used for infantry tactics, engineer exercises, and anti-aircraft
+  # gunnery training (Übungsschießanlage Fliegerabwehr aller Truppen).
+  H FRG 02:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-24V Hind-E
+
+  # Rettberg-Kaserne (Eutin). Occupied by the Bundeswehr starting in 1961 (and renamed Oberst-Herrmann-Kaserne in 2021),
+  # his base was home to Panzeraufklärungsbataillon 6 (Armored Reconnaissance Battalion 6). Equipped with Leopard tanks
+  # and Luchs armored cars, its mission was to scout and delay Warsaw Pact forces advancing from Lübeck.
+  H FRG 18:
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-24V Hind-E
 
   # Naval Station Marienleuchte is a coastal reconnaissance and signals intelligence facility located on the
   # northeastern tip of the island of Fehmarn in the Baltic Sea.
