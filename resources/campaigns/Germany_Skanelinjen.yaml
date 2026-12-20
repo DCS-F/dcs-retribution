@@ -427,6 +427,80 @@ squadrons:
       aircraft:
         - Mi-24V Hind-E
 
+  # During the Cold War, Lolland-Falster Airport (also known as Maribo Airport, ICAO: EKMB) in southern Denmark was
+  # primarily a small, municipal civilian airfield located in a highly sensitive Baltic chokepoint.
+  # Built in 1965 as a grass strip, it expanded gradually over the late Cold War and occasionally supported
+  # military helicopters or ad-hoc operations alongside local aviation.
+  Lolland-Falster Airport:
+
+  # During the Cold War, Flyvestation Avnø (Air Base Avnø, ICAO: EKAV) on southern Zealand was the Royal Danish
+  # Air Force’s (RDAF) primary elementary flying school. Operating on a drained grass landing field without a
+  # paved runway, it trained almost every Danish military pilot from 1946 until its closure in 1993.
+  Avno:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - L-39ZA Albatros
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - Mi-24V Hind-E
+
+  # During the Cold War, Sjöbo/Björka (designated Fält 1, code 23, facility Anl 121, ICAO: ESFJ) was one of southern
+  # Sweden's largest and oldest wartime air bases — acting as the main hub base to which the Tågra road strip
+  # was linked.
+  Sjöbo:
+    - primary: Strike
+      secondary: air-to-ground
+      aircraft:
+        - B-52H Stratofortress
+    - primary: BAI
+      secondary: any
+      aircraft:
+        - F-4E Phantom II
+    - primary: BAI
+      secondary: any
+      aircraft:
+        - F-4C Phantom II
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - F-104C Starfighter
+    - primary: SEAD
+      secondary: air-to-ground
+      aircraft:
+        - Su-24M Fencer-D
+    - primary: Transport
+      aircraft:
+        - C-130
+    - primary: Transport
+      aircraft:
+        - CH-47D
+    - primary: AEW&C
+      aircraft:
+        - E-3A
+    - primary: Refueling
+      aircraft:
+        - KC-130
+    - primary: Refueling
+      aircraft:
+        - KC-130J
+
+  # During the Cold War, Tågra (designated Fält 81, also known as Sjöbo/Tågra, facility number Anl 161) in Skåne was
+  # one of Sweden’s earliest road-based wartime air bases, built directly onto a widened stretch of public highway.
+  # Unlike standard Swedish reserve highway strips (reservvägbaser), Tågra was constructed as a full Bas 60 regular
+  # wartime base. Used primarily by J 35 Draken fighters from F 10 Ängelholm, JA 37 Viggen fighters from F 17 Kallinge,
+  # and AJ 37 Viggen attack jets from F 7 Såtenäs and F 6 Karlsborg.
+  Tågra:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - AJS-37 Viggen
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - UH-1H Iroquois
+
   Ubon RTAFB North:
     - primary: BARCAP
       secondary: any
