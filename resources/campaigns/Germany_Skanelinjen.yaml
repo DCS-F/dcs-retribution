@@ -446,6 +446,12 @@ squadrons:
       aircraft:
         - Mi-24V Hind-E
 
+  # During the Cold War, Malmö-Sturup Airport (facility number Anl 186, ICAO: ESMS) was built primarily as southern
+  # Sweden's new international commercial airport—replacing the cramped Bulltofta airfield in 1972—but it was
+  # simultaneously registered in the Swedish Air Force's Bas 60 wartime base network.
+  Sturup:
+    
+
   # During the Cold War, the airfield at Revinge (just northwest of Sjöbo/Björka, between Södra Sandby and Revingeby)
   # was one of Sweden’s very first experimental highway road strips (flygraka / vägbas), built in the 1950s directly
   # onto the country road running along the edge of the Revingehed military training area.
@@ -456,6 +462,16 @@ squadrons:
   # Public road & armor range: The straight road section between Södra Sandby and Revinge is still part of the public
   # road network, while the surrounding Revingehed remains Sweden's largest armored training area under South Skåne
   # Regiment (P 7).
+  Revinge:
+    - primary: CAS
+      secondary: air-to-ground
+      aircraft:
+        - AJS-37 Viggen
+    - primary: Air Assault
+      secondary: any
+      aircraft:
+        - UH-1H Iroquois
+
 
   # During the Cold War, Sjöbo/Björka (designated Fält 1, code 23, facility Anl 121, ICAO: ESFJ) was one of southern
   # Sweden's largest and oldest wartime air bases — acting as the main hub base to which the Tågra road strip
